@@ -60,6 +60,7 @@ add_tsts_to_overview#:#Add Tests to Overview
 result_presentation#:#Display data as
 percentage#:#Percentage
 act_max#:#Reached Points
+marks#:#Marks (short form)
 test_overview_hdr_sum#:#Sum
 result_column#:#Combined Sum Column
 points_column#:#Result Column Points

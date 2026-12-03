@@ -27,6 +27,7 @@ class ilObjTestOverview extends ilObjectPlugin
 {
     public const PRESENTATION_PERCENTAGE = 'percentage';
     public const PRESENTATION_POINTS     = 'points';
+    public const PRESENTATION_MARKS      = 'marks';
 
     private $test_objects = array();
     private $test_obj_id_by_ref_id;

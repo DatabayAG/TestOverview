@@ -62,4 +62,5 @@ not_started#:#Not started
 in_progress#:#In progress
 completed#:#Completed
 failed#:#Failed
+marks#:#Notas (versão curta)
 add_tsts_from_course#:#Add tests from course

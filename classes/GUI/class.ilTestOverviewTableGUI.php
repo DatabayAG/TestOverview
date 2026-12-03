@@ -274,6 +274,10 @@ class ilTestOverviewTableGUI extends ilTOMappedTableGUI
                         $reached_points = $reached_points + $testResult['pass']['total_reached_points'];
                         if ($this->parent_obj->getObject()->getResultPresentation() == ilObjTestOverview::PRESENTATION_PERCENTAGE) {
                             $result = sprintf("%.2f %%", (float) $testResult['pass']['percent'] * 100);
+                        }
+                        else if ($this->parent_obj->getObject()->getResultPresentation() == ilObjTestOverview::PRESENTATION_MARKS) {
+                            $mark = $test->getMarkSchema()->getMatchingMark($testResult['pass']['percent'] * 100);
+                            $result = $mark->getShortName();
                         } else {
                             if ($this->overview->getPointsColumn() && $this->overview->getHeaderPoints()) {
                                 $result = $testResult['pass']['total_reached_points'];
